@@ -42,5 +42,26 @@ Calculator example:
 ![Fixed Calculator](../assets/large-value.png)
 * Sources used: [Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace).
 
+### 11/22/26:
+#### Learning Log #3 (KaTeX)
+* Katex is library that can be used to render mathematical expressions in text fortmat.
+* It is fast, self-contained, and produces high quality text output for mathetemtical expressions or formulas.
+* Symbols and commands usually need double backlashes (//) inside standard Javascript strings so charcaters aren't swallowed.
+
+I learned all this from watching this [Youtube video](https://www.youtube.com/watch?v=LGbGnzKWipI) that is giivng a walkthrough of of hooking up KaTeX.
+
+*Later I tinkered with by seeing if it can actually print of the square root sign like I saw in the video, so I copied some of the code from the video and made a [KaTeX Tinkering File](./KaTeX.html). This basiacally showed me I can create square roots for multiple numbers. For example here is square root of 144, [here](image.png).
+
+To take it a step further I made it compute what the square root of 144 is which is 12. [computing](image-1.png).
+How it works:
+* Math.sqrt(144) does the actual amth in JavaScript and stores 12 in answer.
+* backticks `...` with ${num} and ${answer} push 144 and 12 into the string "\\sqrt{144} = 12".
+* katex.renderToString(...) formats that full string so you see the proper radical symbol, 144, =, and 12 together.
+
+So I can basically swap 144 for any number such as 16, 64, 81, 225.
+
+
+
+
 
 
