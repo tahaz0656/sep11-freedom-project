@@ -50,7 +50,7 @@ Calculator example:
 
 I learned all this from watching this [Youtube video](https://www.youtube.com/watch?v=LGbGnzKWipI) that is giivng a walkthrough of of hooking up KaTeX.
 
-*Later I tinkered with by seeing if it can actually print of the square root sign like I saw in the video, so I copied some of the code from the video and made a [KaTeX Tinkering File](./KaTeX.html). This basiacally showed me I can create square roots for multiple numbers. For example here is square root of 144, [here](image.png).
+* Later I tinkered with by seeing if it can actually print of the square root sign like I saw in the video, so I copied some of the code from the video and made a [KaTeX Tinkering File](./KaTeX.html). This basiacally showed me I can create square roots for multiple numbers. For example here is square root of 144, [here](image.png).
 
 To take it a step further I made it compute what the square root of 144 is which is 12. [computing](image-1.png).
 How it works:
@@ -61,7 +61,26 @@ How it works:
 So I can basically swap 144 for any number such as 16, 64, 81, 225.
 
 
+###  11/29/26
+#### Learning Log #4 (KaTeX)
+* Watched [David Raj Micheal's video](https://www.youtube.com/watch?v=KET6T6HZD2w) on adding KaTeX to a basic HTML page using a CDN instead of heavy math setups
+* Looked at how the <head> gets the KaTeX stylesheet, core script, and auto-render extension so math shows up once the page loads
+* Saw how he built a small local HTML test file with inline $ and display $$ math (like a quadratic formula, an integral, and a simple matrix) to mess around with the syntax and delimiters
+* Checked out how KaTeX renders fast in the browser and compares to MathJax on speed and setup weight.
 
+I just started with a plain HTML page, went to katex.org like in the video to copy the CDN links and auto-render setup into the <head>, and then wrote a few basic math lines like addition, subtraction, multiplication, and a fraction—in the body using \( ... \) and $$ ... $$ and opened it in my browser to see it render.
+
+### 12/7/26
+#### Learning Log #5
+* Today I will try to connect math.js and KaTeX together to see how they render and display equations and calculations on a website.
+
+* Since Math.Js evaluates expressions and handles math logic and KaTeX displays the formatted math cleanly on a page, I will use both ose these to calculate and format easy equations.
+
+1. I used the official KaTeX setup guide to grab the CDN link and script tags.
+2. I grabbed the Math.js browser CDN link from its documentation so JavaScript could actually calculate expressions instead of just showing text.
+3. I looked up basic methods in both libraries (math.parse(), .evaluate(), and .toTex() from Math.js, and katex.render() from KaTeX) and connected them in a short script tag inside a plain HTML file so one library solves the problem and the other displays it. 
+This is what I made that shows basic math caculation using both math.js and Katex.
+[math.js + KaTeX](katexmath.html)
 
 
 

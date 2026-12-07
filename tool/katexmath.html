@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjs@13.2.0/lib/browser/math.js"></script>
+</head>
+<body>
+  <div id="math-box"></div>
+
+  <script>
+    const problem = math.parse("3/4 + 1/2");
+    const answer = problem.evaluate(); 
+
+ 
+    katex.render(problem.toTex() + " = " + answer, document.getElementById("math-box"));
+  </script>
+</body>
+</html>
