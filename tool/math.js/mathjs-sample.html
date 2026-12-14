@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>math.js Simple Algebra & Variables</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/13.2.0/math.js"></script>
+</head>
+<body>
+  <h2>math.js Simple Algebra & Variables</h2>
+  <pre id="output"></pre>
+
+  <script>
+    const out = document.getElementById("output");
+
+    // 1. Combine like terms
+    const simplified = math.simplify("2x + 3x + 5 - 2").toString();
+
+    // 2. Plug numbers into variables
+    const values = { x: 4, y: 3 };
+    const answer = math.evaluate("2x + y", values);
+
+    // 3. Convert units
+    const feetToInches = math.evaluate("5 feet to inches").toString();
+
+    out.textContent =
+      `Simplify (2x + 3x + 5 - 2): ${simplified}\n` +
+      `Evaluate (2x + y) when x=4, y=3: ${answer}\n` +
+      `Convert 5 feet to inches: ${feetToInches}`;
+  </script>
+</body>
+</html>
